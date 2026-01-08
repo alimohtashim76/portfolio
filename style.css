@@ -1,0 +1,119 @@
+body {
+  background-color: #020617;
+  color: #e5e7eb;
+  scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+.navbar {
+  background: rgba(2, 6, 23, 0.9);
+  backdrop-filter: blur(10px);
+}
+
+/* HERO */
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding-top: 80px;
+}
+
+.hero-section h1 span {
+  color: #6366f1;
+}
+
+.hero-section p {
+  color: #94a3b8;
+  max-width: 500px;
+  margin: 20px 0;
+}
+
+.profile-img {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #6366f1;
+  box-shadow: 0 0 40px rgba(99,102,241,0.5);
+}
+
+/* SECTIONS */
+.section-dark {
+  padding: 80px 0;
+  background: #020617;
+}
+
+.section-light {
+  padding: 80px 0;
+  background: #f8fafc;
+  color: #020617;
+}
+
+.section-title {
+  font-size: 36px;
+  margin-bottom: 30px;
+}
+
+.section-title.dark {
+  color: #020617;
+}
+
+.section-text {
+  max-width: 800px;
+  color: #cbd5f5;
+}
+
+/* SKILLS */
+.skill-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  background: #334155;
+}
+
+/* PROJECTS */
+.project-card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  padding: 25px;
+  border-radius: 16px;
+  transition: transform 0.3s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 30px rgba(99,102,241,0.3);
+}
+
+/* CONTACT */
+.contact-card {
+  background: #e5e7eb;
+  padding: 25px;
+  border-radius: 16px;
+}
+
+.contact-card a {
+  text-decoration: none;
+  color: #4f46e5;
+}
+
+/* FOOTER */
+footer {
+  background: #020617;
+  padding: 20px;
+  color: #94a3b8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .profile-img {
+    width: 200px;
+    height: 200px;
+    margin-top: 30px;
+  }
+}
