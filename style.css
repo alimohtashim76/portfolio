@@ -747,6 +747,116 @@ body.light-theme .rumi-mock-ui {
   cursor: pointer;
 }
 
+/* Interactive Mock Extension Popup Visual for PhishLens in Featured Section */
+.phishlens-mock-ui {
+  width: 100%;
+  max-width: 360px;
+  background: #0f172a;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+body.light-theme .phishlens-mock-ui {
+  background: #ffffff;
+  border-color: rgba(0,0,0,0.1);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.mock-ui-body {
+  /* shared with RUMI mock, re-used here for padding/layout consistency */
+}
+
+.phishlens-mock-ui .mock-ui-body {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mock-url-chip {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-family: 'Courier New', monospace;
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+body.light-theme .mock-url-chip {
+  background: rgba(0, 0, 0, 0.04);
+}
+
+.mock-verdict-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.mock-verdict-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: #ffffff;
+}
+
+.mock-verdict-badge.safe { background: #16a34a; }
+.mock-verdict-badge.suspicious { background: #d97706; }
+.mock-verdict-badge.phishing { background: #dc2626; }
+
+.mock-verdict-confidence {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.mock-risk-track {
+  position: relative;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #16a34a 0%, #d97706 50%, #dc2626 100%);
+}
+
+.mock-risk-marker {
+  position: absolute;
+  top: -2px;
+  width: 2px;
+  height: 10px;
+  background: var(--text-primary);
+  border-radius: 2px;
+  transform: translateX(-50%);
+}
+
+.mock-risk-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
+.mock-reasons-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.mock-reasons-list {
+  margin: 4px 0 0;
+  padding-left: 16px;
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
 /* Project Cards Grid */
 .projects-grid {
   display: grid;

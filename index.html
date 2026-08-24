@@ -7,7 +7,7 @@
   
   <title>Mohtashim Ali | AI Engineer & MCA Student Portfolio</title>
   
-  <meta name="description" content="Portfolio of Mohtashim Ali, Aspiring AI Engineer and MCA Student at IUST Awantipora Kashmir, specializing in Machine Learning, NLP, and RAG architectures (Project RUMI).">
+  <meta name="description" content="Portfolio of Mohtashim Ali, Aspiring AI Engineer and MCA Student at IUST Awantipora Kashmir, specializing in Machine Learning, NLP, RAG architectures (Project RUMI), and full-stack ML systems (PhishLens phishing detection).">
   
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -204,6 +204,21 @@
           <h3 class="skill-name">HTML5 / CSS3 / JS</h3>
           <p>Responsive design, user-centered responsive frontends</p>
         </div>
+        <div class="glass-card skill-card-new" data-category="backend">
+          <i class="fa-brands fa-docker skill-icon"></i>
+          <h3 class="skill-name">Docker</h3>
+          <p>Containerized backend services, multi-stage builds</p>
+        </div>
+        <div class="glass-card skill-card-new" data-category="backend">
+          <i class="fa-solid fa-database skill-icon"></i>
+          <h3 class="skill-name">SQLite</h3>
+          <p>Indexed lookups, embedded databases for fast pre-filtering</p>
+        </div>
+        <div class="glass-card skill-card-new" data-category="backend">
+          <i class="fa-brands fa-chrome skill-icon"></i>
+          <h3 class="skill-name">Chrome Extension Development</h3>
+          <p>Manifest V3, service workers, chrome.tabs / chrome.storage APIs</p>
+        </div>
       </div>
     </div>
   </section>
@@ -279,6 +294,79 @@
               <div class="mock-ui-input">
                 <input type="text" placeholder="Type a message..." disabled>
                 <i class="fa-solid fa-paper-plane mock-ui-send"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Featured Project: PhishLens -->
+      <div class="featured-project">
+        <div class="glass-card featured-card">
+          <div class="featured-content">
+            <span class="featured-label"><i class="fa-solid fa-star"></i> Featured Project</span>
+            <h3 class="featured-title">PhishLens: AI Phishing Detection Chrome Extension</h3>
+            <p class="featured-description">
+              A full-stack phishing detection system that classifies URLs in real time as you browse. A FastAPI backend runs a two-stage pipeline &mdash; an indexed SQLite lookup against the top 100,000 Tranco-ranked domains as an instant pre-filter, then a trained ML model for anything not already recognized &mdash; and a Manifest V3 Chrome extension surfaces the verdict live in the toolbar.
+            </p>
+            <div class="featured-meta">
+              <h4 class="featured-meta-title">Architectural Pillars:</h4>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 8px;">
+                <strong>1. Feature Engineering:</strong> 52 URL-only lexical features engineered from raw URL strings &mdash; no page content, WHOIS, or external API calls.
+              </p>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 8px;">
+                <strong>2. Classification:</strong> RandomForestClassifier trained on 11,430 labeled URLs, reaching 90.03% test accuracy (89.03% 5-fold CV).
+              </p>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 12px;">
+                <strong>3. Reputation Pre-Filter:</strong> Indexed SQLite lookup against the Tranco top 100K, eliminating false positives on well-known domains before ML inference ever runs.
+              </p>
+              
+              <div style="margin-top: 16px;">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">FastAPI</span>
+                <span class="tech-tag">scikit-learn</span>
+                <span class="tech-tag">SQLite</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">Chrome Extension (MV3)</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+            </div>
+            
+            <div>
+              <a href="https://github.com/alimohtashim76/phishlens" target="_blank" class="btn-custom btn-primary-glow" style="padding: 10px 22px; font-size: 0.85rem;">
+                <i class="fa-brands fa-github"></i> Code on GitHub
+              </a>
+            </div>
+          </div>
+          
+          <div class="featured-visual">
+            <!-- Simulated PhishLens extension popup -->
+            <div class="phishlens-mock-ui">
+              <div class="mock-ui-header">
+                <i class="fa-solid fa-shield-halved"></i> PhishLens
+              </div>
+              <div class="mock-ui-body">
+                <div class="mock-url-chip">http://paypal-secure-login.tk/verify-account</div>
+                <div class="mock-verdict-row">
+                  <span class="mock-verdict-badge phishing">Phishing</span>
+                  <span class="mock-verdict-confidence">83% confidence</span>
+                </div>
+                <div class="mock-risk-meter">
+                  <div class="mock-risk-track">
+                    <div class="mock-risk-marker" style="left: 83%;"></div>
+                  </div>
+                  <div class="mock-risk-labels">
+                    <span>Safe</span>
+                    <span>Risk: 83/100</span>
+                    <span>Phishing</span>
+                  </div>
+                </div>
+                <div class="mock-reasons-label">Why</div>
+                <ul class="mock-reasons-list">
+                  <li>Connection is not secured with HTTPS</li>
+                  <li>Domain contains a hyphen, a common phishing trick</li>
+                  <li>Domain uses a top-level domain often associated with spam</li>
+                </ul>
               </div>
             </div>
           </div>
@@ -440,6 +528,7 @@
             
             <div class="suggested-chips">
               <button class="chip" onclick="askRumi('Tell me about Project RUMI')">Tell me about Project RUMI</button>
+              <button class="chip" onclick="askRumi('Tell me about PhishLens')">Tell me about PhishLens</button>
               <button class="chip" onclick="askRumi('What are Mohtashim\'s key skills?')">What are Mohtashim's key skills?</button>
               <button class="chip" onclick="askRumi('Where does he study?')">Where does he study?</button>
               <button class="chip" onclick="askRumi('Show contact details')">Show contact details</button>

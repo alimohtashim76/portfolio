@@ -22,6 +22,7 @@ function initTypewriter() {
   const words = [
     'AI & ML Engineer',
     'RAG Systems Developer',
+    'Full-Stack ML Developer',
     'MCA Student @ IUST',
     'NLP Enthusiast'
   ];
@@ -259,8 +260,13 @@ const rumiKB = [
     citation: "iust_academic_synopsis_refined.pdf"
   },
   {
+    keys: ['phishlens', 'phishing', 'phishing detection', 'chrome extension', 'security project'],
+    answer: "<strong>PhishLens</strong> is a full-stack phishing detection system: a FastAPI backend running a two-stage pipeline &mdash; an indexed SQLite lookup against the top 100,000 Tranco domains as an instant pre-filter, then a RandomForestClassifier (trained on 11,430 URLs, 90.03% test accuracy) for anything not already recognized &mdash; paired with a Manifest V3 Chrome extension that flags risky sites live in the toolbar as you browse.",
+    citation: "github.com/alimohtashim76/phishlens"
+  },
+  {
     keys: ['skills', 'technologies', 'expertise', 'what can he do', 'programming languages'],
-    answer: "Mohtashim Ali's engineering stack includes:<br>• <strong>Core Programming:</strong> Python, Java, C, SQL<br>• <strong>AI/ML & NLP:</strong> Retrieval-Augmented Generation (RAG), Dense Vector Search (ChromaDB), HuggingFace, Deep Learning (TensorFlow), scikit-learn<br>• <strong>Frameworks:</strong> FastAPI, Flask, Streamlit, LangChain<br>• <strong>Web Frontend:</strong> Responsive HTML5, CSS3 variables, and vanilla JavaScript.",
+    answer: "Mohtashim Ali's engineering stack includes:<br>• <strong>Core Programming:</strong> Python, Java, C, SQL<br>• <strong>AI/ML & NLP:</strong> Retrieval-Augmented Generation (RAG), Dense Vector Search (ChromaDB), HuggingFace, Deep Learning (TensorFlow), scikit-learn<br>• <strong>Frameworks:</strong> FastAPI, Flask, Streamlit, LangChain<br>• <strong>Backend & Infra:</strong> Docker, SQLite, REST API design<br>• <strong>Browser Extensions:</strong> Manifest V3 Chrome extensions, chrome.tabs / chrome.storage APIs<br>• <strong>Web Frontend:</strong> Responsive HTML5, CSS3 variables, and vanilla JavaScript.",
     citation: "portfolio_skills_index"
   },
   {
